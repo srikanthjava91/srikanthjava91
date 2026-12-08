@@ -1,6 +1,6 @@
 # Hi, I'm Srikanth! 👋
 
-### Java Full Stack Developer | Technical Trainer | Software Engineer
+### Java Full Stack Developer | Technical Trainer | Lead Software Engineer | Vcube Software Solutions
 
 With **14 years of IT experience**, I specialize in designing, developing, and teaching enterprise-level Java applications.
 
