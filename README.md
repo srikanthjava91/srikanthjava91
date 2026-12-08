@@ -1,5 +1,17 @@
 # Hi, I'm Srikanth! 👋
 
+Venkata Naga Srikanth C.
+Senior Java Full Stack Developer | 14 Years IT Experience | OCJP Certified | Technical Trainer
+
+Java
+Spring Boot
+Microservices
+Generative AI
+React
+DSA
+
+Wells Fargo • Dell • Oracle • NetElixir
+
 ### Java Full Stack Developer | Technical Trainer | Lead Software Engineer | Vcube Software Solutions
 
 With **14 years of IT experience**, I specialize in designing, developing, and teaching enterprise-level Java applications.
